@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=false": {
+      "model": "trueanti:block/antiblock"
+    },
+    "lit=true": {
+      "model": "trueanti:block/antiblock"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "trueanti:antiblock"
+  },
+  "result": {
+    "id": "trueanti:antiblock",
+    "count": 1,
+    "components": {
+      "trueanti:wand_settings": {
+        "color_rgb": 3390446,
+        "shader_id": 26,
+        "lit": true
+      }
+    }
+  }
+}

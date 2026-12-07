@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "SSS",
+    "SGS",
+    "SSS"
+  ],
+  "key": {
+    "S": {
+      "tag": "c:stones"
+    },
+    "G": {
+      "item": "trueanti:micronano_glowstone"
+    }
+  },
+  "result": {
+    "id": "trueanti:antiblock",
+    "count": 16
+  }
+}

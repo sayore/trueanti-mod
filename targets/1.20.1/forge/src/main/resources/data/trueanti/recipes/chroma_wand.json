@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "  M",
+    " S ",
+    "A  "
+  ],
+  "key": {
+    "M": {
+      "item": "trueanti:micronano_glowstone"
+    },
+    "S": {
+      "tag": "forge:rods/wooden"
+    },
+    "A": {
+      "tag": "forge:gems/amethyst"
+    }
+  },
+  "result": {
+    "count": 1,
+    "item": "trueanti:chroma_wand"
+  }
+}

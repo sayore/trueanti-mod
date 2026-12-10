@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "WWW",
+    "WGW",
+    "WWW"
+  ],
+  "key": {
+    "W": {
+      "item": "chipfactory:circuit_board"
+    },
+    "G": {
+      "item": "trueanti:micronano_glowstone"
+    }
+  },
+  "result": {
+    "id": "trueanti:antiblock",
+    "count": 32
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "chipfactory"
+      ]
+    }
+  ]
+}

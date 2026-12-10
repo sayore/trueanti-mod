@@ -1,6 +1,6 @@
 # TrueAnti (`trueanti-mod`)
 
-A **NeoForge 1.21.1** building & shader mod adding **True Shadowless RGB-Colorable Antiblocks** with **32 procedural GLSL skybox & false-infinity shaders**, toggleable light emission (`0` or `15`), affordable **MicroNano Glowstone** crafting, and a **Chroma Wand**.
+A **Minecraft 1.21.1 (NeoForge & Fabric) & 1.20.1 (Forge & Fabric)** building & shader mod adding **True Shadowless RGB-Colorable Antiblocks** with **32 procedural GLSL skybox & false-infinity shaders**, toggleable light emission (`0` or `15`), affordable **MicroNano Glowstone** crafting, and a **Chroma Wand**.
 
 ![32-Shader Gallery](./docs/screenshots/trueanti_01_gallery_32.png)
 
@@ -25,4 +25,19 @@ A **NeoForge 1.21.1** building & shader mod adding **True Shadowless RGB-Colorab
 ```bash
 ./gradlew build
 ./gradlew runVisualTest
+```
+
+## Supported Versions & Modloaders
+
+| Minecraft | Loaders | Java | Release Asset |
+|---|---|---|---|
+| **1.21.1** | NeoForge, Fabric | 21 | `trueanti-1.21.1-neoforge.jar`, `trueanti-1.21.1-fabric.jar` |
+| **1.20.1** | Forge, Fabric | 17 | `trueanti-1.20.1-forge.jar`, `trueanti-1.20.1-fabric.jar` |
+
+> **Install**: Download the JAR matching your Minecraft version and modloader from [GitHub Releases](https://github.com/sayore/trueanti-mod/releases) and place it in your `mods/` folder (client & server). Fabric builds require **Fabric API**.
+
+## Building All Targets
+```bash
+./build-matrix.sh        # Builds all 4 targets (1.21.1 NeoForge/Fabric + 1.20.1 Forge/Fabric)
+./collect-jars.sh        # Collects all 4 JARs + SHA256SUMS.txt into dist/
 ```

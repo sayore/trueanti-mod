@@ -1,0 +1,18 @@
+{
+  "type": "mekanism:crushing",
+  "input": {
+    "tag": "c:dusts/glowstone"
+  },
+  "output": {
+    "id": "trueanti:micronano_glowstone",
+    "count": 24
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "mekanism"
+      ]
+    }
+  ]
+}

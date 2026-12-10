@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "GGG",
+    "GMG",
+    "GGG"
+  ],
+  "key": {
+    "G": {
+      "tag": "forge:glass"
+    },
+    "M": {
+      "item": "trueanti:micronano_glowstone"
+    }
+  },
+  "result": {
+    "count": 16,
+    "item": "trueanti:antiblock"
+  }
+}

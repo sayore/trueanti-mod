@@ -1,0 +1,8 @@
+{
+  "type": "trueanti:antiblock_stonecutting",
+  "ingredient": {
+    "item": "trueanti:antiblock"
+  },
+  "shader_id": 0,
+  "count": 1
+}

@@ -1,0 +1,19 @@
+{
+  "itemGroup.trueanti": "TrueAnti",
+  "block.trueanti.antiblock": "True Antiblock",
+  "item.trueanti.micronano_glowstone": "MicroNano Glowstone",
+  "item.trueanti.chroma_wand": "Chroma Wand",
+  "tooltip.trueanti.chroma_wand": "Shift+Right-Click to copy, Right-Click to paint",
+  "message.trueanti.wand_copied": "Copied Antiblock settings to Chroma Wand",
+  "message.trueanti.wand_applied": "Applied Chroma Wand settings",
+  "message.trueanti.light_on": "Antiblock Light: ON (15)",
+  "message.trueanti.light_off": "Antiblock Light: OFF (0)",
+  "message.trueanti.dyed": "Tinted Antiblock to %s",
+  "jei.trueanti.antiblock.info": "True Shadowless Antiblock with 32 procedural skybox & false-infinity shaders, full 24-bit RGB color, and toggleable light (0 or 15). Right-click to configure, right-click with any dye to tint, or use a Chroma Wand / modded wrench.",
+  "jei.trueanti.micronano_glowstone.info": "Refined glowstone dust used to craft True Antiblocks and the Chroma Wand. Yields 16 per Glowstone Dust (or 24 via Create Milling/Crushing or Mekanism Crushing).",
+  "jei.trueanti.chroma_wand.info": "Shift+Right-Click an Antiblock to copy its Shader, RGB color, and Light state. Right-Click another Antiblock to paint it. Also works as a #c:tools/wrench!",
+  "jade.trueanti.shader": "Shader: #%s %s (%s)",
+  "jade.trueanti.color": "Color: %s",
+  "jade.trueanti.light_on": "Light: ON (15)",
+  "jade.trueanti.light_off": "Light: OFF (0)"
+}

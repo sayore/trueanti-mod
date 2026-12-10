@@ -1,0 +1,19 @@
+{
+  "itemGroup.trueanti": "TrueAnti",
+  "block.trueanti.antiblock": "Wahrer Antiblock",
+  "item.trueanti.micronano_glowstone": "MicroNano-Glowstone",
+  "item.trueanti.chroma_wand": "Chroma-Zauberstab",
+  "tooltip.trueanti.chroma_wand": "Shift+Rechtsklick zum Kopieren, Rechtsklick zum Bemalen",
+  "message.trueanti.wand_copied": "Antiblock-Einstellungen auf Chroma-Zauberstab kopiert",
+  "message.trueanti.wand_applied": "Chroma-Zauberstab-Einstellungen angewendet",
+  "message.trueanti.light_on": "Antiblock-Licht: AN (15)",
+  "message.trueanti.light_off": "Antiblock-Licht: AUS (0)",
+  "message.trueanti.dyed": "Antiblock auf %s gefärbt",
+  "jei.trueanti.antiblock.info": "Schattenloser Wahrer Antiblock mit 32 prozeduralen Skybox- & False-Infinity-Shadern, 24-Bit-RGB-Farbe und umschaltbarem Licht (0 oder 15). Rechtsklick zum Konfigurieren, mit beliebigem Farbstoff färben oder Chroma-Zauberstab / Mod-Wrench nutzen.",
+  "jei.trueanti.micronano_glowstone.info": "Verfeinerter Glowstone-Staub für Wahre Antiblocks und den Chroma-Zauberstab. Ergibt 16 pro Glowstone-Staub (oder 24 über Create Milling/Crushing bzw. Mekanism Crushing).",
+  "jei.trueanti.chroma_wand.info": "Shift+Rechtsklick auf einen Antiblock kopiert Shader, RGB-Farbe und Lichtstatus. Rechtsklick überträgt sie. Zählt auch als #c:tools/wrench!",
+  "jade.trueanti.shader": "Shader: #%s %s (%s)",
+  "jade.trueanti.color": "Farbe: %s",
+  "jade.trueanti.light_on": "Licht: AN (15)",
+  "jade.trueanti.light_off": "Licht: AUS (0)"
+}
